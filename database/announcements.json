@@ -1,0 +1,18 @@
+[
+  {
+    "id": "ANN-001",
+    "title": "Annual Hackathon 2026 Registration Open",
+    "description": "Register your team of 4 for the Smart Campus Hackathon featuring $10,000 in prizes!",
+    "date": "2026-07-21",
+    "priority": "High",
+    "author": "Dr. Sarah Jenkins"
+  },
+  {
+    "id": "ANN-002",
+    "title": "Campus Wide AI & Data Science Workshop",
+    "description": "Hands-on session on LLMs, Computer Vision, and Neural Networks on Friday at Main Auditorium.",
+    "date": "2026-07-21",
+    "priority": "Medium",
+    "author": "Prof. Robert Langdon"
+  }
+]

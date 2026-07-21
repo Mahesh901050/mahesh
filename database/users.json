@@ -1,0 +1,38 @@
+[
+  {
+    "id": "USR-101",
+    "full_name": "Dr. Sarah Jenkins",
+    "username": "admin",
+    "email": "admin@smartcampus.edu",
+    "phone": "+19876543210",
+    "department": "Computer Science & Engineering",
+    "year": "Faculty",
+    "password": "$2b$12$fySA2TI.OlJUpM4InVxnYertz5PTsjpCa4uKA4uXUQ5YxxFJh5vgO",
+    "role": "Admin",
+    "created_at": "2026-07-21"
+  },
+  {
+    "id": "USR-102",
+    "full_name": "Prof. Robert Langdon",
+    "username": "faculty",
+    "email": "faculty@smartcampus.edu",
+    "phone": "+19876543211",
+    "department": "Information Technology",
+    "year": "Faculty",
+    "password": "$2b$12$Nb9EvEj9Ku47BAsznagFjebmtEX4KSmWyBwGFMEPoiw9Af9zjSzX2",
+    "role": "Faculty",
+    "created_at": "2026-07-21"
+  },
+  {
+    "id": "USR-103",
+    "full_name": "mahesh reddy",
+    "username": "mahesh",
+    "email": "maheshreddymanneti112@gmail.com",
+    "phone": "9010501193",
+    "department": "Computer Science & Engineering",
+    "year": "4th Year",
+    "password": "$2b$12$oMnfR0UCZBkqkraz3MGmL.RdNNJ34CXK44DTDxkZctvJTEPil7c7G",
+    "role": "Student",
+    "created_at": "2026-07-21 12:29:44"
+  }
+]

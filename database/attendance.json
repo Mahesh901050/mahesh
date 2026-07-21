@@ -1,0 +1,52 @@
+[
+  {
+    "attendance_id": "ATT-001",
+    "student_id": "STU-2024-001",
+    "student_name": "Alex Mercer",
+    "roll_number": "CS2024001",
+    "department": "Computer Science & Engineering",
+    "date": "2026-07-21",
+    "status": "Present",
+    "marked_by": "admin"
+  },
+  {
+    "attendance_id": "ATT-002",
+    "student_id": "STU-2024-002",
+    "student_name": "Sophia Chen",
+    "roll_number": "CS2024002",
+    "department": "Computer Science & Engineering",
+    "date": "2026-07-21",
+    "status": "Present",
+    "marked_by": "admin"
+  },
+  {
+    "attendance_id": "ATT-003",
+    "student_id": "STU-2024-003",
+    "student_name": "Marcus Vance",
+    "roll_number": "IT2024015",
+    "department": "Information Technology",
+    "date": "2026-07-21",
+    "status": "Absent",
+    "marked_by": "admin"
+  },
+  {
+    "attendance_id": "ATT-004",
+    "student_id": "STU-2024-004",
+    "student_name": "Emma Watson",
+    "roll_number": "ECE2024008",
+    "department": "Electronics & Communication",
+    "date": "2026-07-21",
+    "status": "Leave",
+    "marked_by": "admin"
+  },
+  {
+    "attendance_id": "ATT-005",
+    "student_id": "STU-2024-005",
+    "student_name": "Liam Hemsworth",
+    "roll_number": "ME2024042",
+    "department": "Mechanical Engineering",
+    "date": "2026-07-21",
+    "status": "Late",
+    "marked_by": "admin"
+  }
+]

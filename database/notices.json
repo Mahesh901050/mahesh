@@ -1,0 +1,18 @@
+[
+  {
+    "id": "NTC-001",
+    "title": "Mid-Semester Examination Schedule Released",
+    "description": "The examination timetable for Fall 2026 has been published. Check your student portal.",
+    "expiry_date": "2026-08-30",
+    "category": "Exam",
+    "created_at": "2026-07-21"
+  },
+  {
+    "id": "NTC-002",
+    "title": "Library Extended Hours for Finals",
+    "description": "The Central Library will remain open 24/7 during exam preparation weeks.",
+    "expiry_date": "2026-09-15",
+    "category": "Academic",
+    "created_at": "2026-07-21"
+  }
+]

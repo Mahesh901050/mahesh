@@ -1,0 +1,23 @@
+[
+  {
+    "id": "HIS-103",
+    "timestamp": "2026-07-21 12:30:25",
+    "username": "mahesh",
+    "action": "User Login",
+    "details": "Successful login from maheshreddymanneti112@gmail.com"
+  },
+  {
+    "id": "HIS-102",
+    "timestamp": "2026-07-21 12:29:44",
+    "username": "mahesh",
+    "action": "New Registration",
+    "details": "Account created for mahesh reddy (maheshreddymanneti112@gmail.com)"
+  },
+  {
+    "id": "HIS-001",
+    "timestamp": "2026-07-21 12:15:45",
+    "username": "admin",
+    "action": "System Initialized",
+    "details": "Smart Campus AI System initialized with database tables."
+  }
+]

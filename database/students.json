@@ -1,0 +1,57 @@
+[
+  {
+    "student_id": "STU-2024-001",
+    "name": "Alex Mercer",
+    "roll_number": "CS2024001",
+    "department": "Computer Science & Engineering",
+    "year": "3rd Year",
+    "semester": "Semester 5",
+    "email": "alex.m@smartcampus.edu",
+    "phone": "9876543210",
+    "address": "124 Innovation Way, Tech Park"
+  },
+  {
+    "student_id": "STU-2024-002",
+    "name": "Sophia Chen",
+    "roll_number": "CS2024002",
+    "department": "Computer Science & Engineering",
+    "year": "3rd Year",
+    "semester": "Semester 5",
+    "email": "sophia.c@smartcampus.edu",
+    "phone": "9876543211",
+    "address": "45 Cyber Street, Silicon Heights"
+  },
+  {
+    "student_id": "STU-2024-003",
+    "name": "Marcus Vance",
+    "roll_number": "IT2024015",
+    "department": "Information Technology",
+    "year": "2nd Year",
+    "semester": "Semester 3",
+    "email": "marcus.v@smartcampus.edu",
+    "phone": "9876543212",
+    "address": "89 Digital Drive, Quantum Valley"
+  },
+  {
+    "student_id": "STU-2024-004",
+    "name": "Emma Watson",
+    "roll_number": "ECE2024008",
+    "department": "Electronics & Communication",
+    "year": "4th Year",
+    "semester": "Semester 7",
+    "email": "emma.w@smartcampus.edu",
+    "phone": "9876543213",
+    "address": "12 Signal Boulevard, Micro City"
+  },
+  {
+    "student_id": "STU-2024-005",
+    "name": "Liam Hemsworth",
+    "roll_number": "ME2024042",
+    "department": "Mechanical Engineering",
+    "year": "1st Year",
+    "semester": "Semester 1",
+    "email": "liam.h@smartcampus.edu",
+    "phone": "9876543214",
+    "address": "77 Dynamics Ave, Gear Town"
+  }
+]
